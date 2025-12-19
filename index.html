@@ -147,18 +147,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="portfolio-item">
-                    <div class="portfolio-image">🎨</div>
-                    <div class="portfolio-content">
-                        <h3 class="portfolio-title">Brand Identity Design</h3>
-                        <p class="portfolio-desc">Complete brand identity untuk startup fintech, termasuk logo, guidelines, dan marketing materials.</p>
-                        <div class="portfolio-tags">
-                            <span class="tag">Figma</span>
-                            <span class="tag">Illustrator</span>
-                            <span class="tag">Branding</span>
-                        </div>
-                    </div>
-                </div>
+                
                 <div class="portfolio-item">
                     <div class="portfolio-image">
                         <img src="Media production logo design camera vector _ Premium Vector.jpg" alt="video-editing" class="portfolio-images">
@@ -247,6 +236,14 @@
             </div>
         </div>
     </section>
-
-    <script>
-        // Smooth scroll
+        <audio id="bgm" loop>
+            <source src="warm-chillhop-amp-cozy-lofi-background-music-for-relax-and-study-453299.mp3" type="audio/mpeg">
+        </audio>
+            <script>
+                 const audio = document.getElementById("bgm");
+                 document.addEventListener("click", () => {
+                audio.play().catch(() => {});
+                 }, { once: true });
+            </script>
+</body>
+    
